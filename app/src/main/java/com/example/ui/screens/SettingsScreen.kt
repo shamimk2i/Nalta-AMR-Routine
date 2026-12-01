@@ -55,6 +55,7 @@ import com.example.model.AcademicYear
 import com.example.model.SeasonPreference
 import com.example.model.ThemeMode
 import com.example.ui.MainUiState
+import com.example.ui.components.AppCreditFooter
 
 @Composable
 fun SettingsScreen(
@@ -452,7 +453,7 @@ fun SettingsScreen(
                 }
             }
 
-            item { Spacer(modifier = Modifier.height(12.dp)) }
+            item { AppCreditFooter() }
         }
     }
 

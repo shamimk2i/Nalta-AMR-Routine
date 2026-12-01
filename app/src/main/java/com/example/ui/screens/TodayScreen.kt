@@ -54,6 +54,7 @@ import com.example.model.ScheduleStatus
 import com.example.model.Season
 import com.example.model.SeasonPreference
 import com.example.ui.MainUiState
+import com.example.ui.components.AppCreditFooter
 import com.example.ui.components.LivePulseBadge
 import com.example.ui.components.RoomPill
 import com.example.ui.components.RoutineTimelineCard
@@ -275,7 +276,7 @@ fun TodayScreen(
                 }
             }
 
-            item { Spacer(modifier = Modifier.height(12.dp)) }
+            item { AppCreditFooter() }
         }
     }
 }

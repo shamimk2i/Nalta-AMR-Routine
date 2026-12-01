@@ -57,6 +57,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.example.model.AcademicGroup
 import com.example.model.SeasonPreference
+import com.example.ui.components.AppCreditFooter
 import com.example.ui.theme.groupAccentColor
 import com.example.ui.theme.groupContainerColor
 
@@ -327,6 +328,8 @@ fun OnboardingScreen(
                     modifier = Modifier.size(18.dp),
                 )
             }
+
+            AppCreditFooter()
         }
     }
 }

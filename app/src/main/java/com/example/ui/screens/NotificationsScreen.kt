@@ -44,6 +44,7 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.example.ui.MainUiState
+import com.example.ui.components.AppCreditFooter
 import com.example.ui.theme.AmberWarning
 import com.example.ui.theme.AmberWarningBgDark
 import com.example.ui.theme.AmberWarningBgLight
@@ -372,7 +373,7 @@ fun NotificationsScreen(
                 }
             }
 
-            item { Spacer(modifier = Modifier.height(12.dp)) }
+            item { AppCreditFooter() }
         }
     }
 }

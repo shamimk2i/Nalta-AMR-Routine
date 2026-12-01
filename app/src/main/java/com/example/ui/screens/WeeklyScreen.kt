@@ -50,6 +50,7 @@ import com.example.model.PeriodVisualState
 import com.example.model.RoutineEntry
 import com.example.model.Season
 import com.example.ui.MainUiState
+import com.example.ui.components.AppCreditFooter
 import com.example.ui.components.RoomPill
 import com.example.ui.components.RoutineTimelineCard
 import com.example.ui.theme.JetBrainsMonoFontFamily
@@ -283,6 +284,8 @@ fun WeeklyScreen(
                             )
                         }
                     }
+
+                    item { AppCreditFooter() }
                 }
             }
         }

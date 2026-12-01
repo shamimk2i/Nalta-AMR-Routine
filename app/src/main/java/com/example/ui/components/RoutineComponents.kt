@@ -379,3 +379,20 @@ fun RoutineTimelineCard(
         }
     }
 }
+
+@Composable
+fun AppCreditFooter(modifier: Modifier = Modifier) {
+    Box(
+        modifier = modifier
+            .fillMaxWidth()
+            .padding(top = 6.dp, bottom = 14.dp),
+        contentAlignment = Alignment.Center,
+    ) {
+        Text(
+            text = "app by @shamimk2i",
+            style = MaterialTheme.typography.labelSmall.copy(
+                color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.72f),
+            ),
+        )
+    }
+}
