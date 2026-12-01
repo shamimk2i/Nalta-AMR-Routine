@@ -1,0 +1,6 @@
+{
+  "name": "Nalta AMR",
+  "description": "Smart seasonal class routine and timetable companion for Nalta AMR College students in Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
